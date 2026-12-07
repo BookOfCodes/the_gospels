@@ -1,3 +1,3 @@
-# the_gospels
+# Book of Matthew
 
-the good news of Matthew
+I decided to write out the book of Matthew to get a better deeper understanding of the scripture.
